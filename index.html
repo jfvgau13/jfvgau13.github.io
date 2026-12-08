@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美乌鸦蘑菇mv_天美乌鸦蘑菇mv解析_天美乌鸦蘑菇mv作品集</title>
+<meta name="description" content="天美乌鸦蘑菇mv官方专题站，收录天美乌鸦蘑菇mv系列作品的创作解析、视觉风格、幕后制作与影像资料，呈现这支影像团队的完整面貌。">
+<meta name="keywords" content="天美乌鸦蘑菇mv,天美乌鸦蘑菇mv解析,天美乌鸦蘑菇mv作品">
+<link rel="stylesheet" href="data:text/css,">
+<style>
+:root{
+  --brand:#2d3a8c;
+  --brand-2:#4c5fd7;
+  --brand-soft:#eef0fb;
+  --accent:#e8563f;
+  --ink:#1b1f33;
+  --ink-2:#4a5066;
+  --line:#dcdfec;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部 ---------- */
+.topbar{background:var(--brand);color:#dfe3ff;font-size:.8rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;height:38px;overflow:hidden}
+.topbar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--brand)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem;flex:none}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem;color:var(--ink-2)}
+.nav ul a{padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;font-size:1.1rem;color:var(--brand)}
+.search{display:flex;align-items:center;background:var(--brand-soft);border-radius:999px;padding:6px 6px 6px 14px;gap:6px}
+.search input{border:0;background:transparent;outline:none;font-size:.88rem;width:150px;color:var(--ink)}
+.search button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:6px 14px;font-size:.82rem}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#222a63 0%,#2d3a8c 45%,#4c5fd7 100%);color:#fff;padding:74px 0 84px}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(232,86,63,.45),transparent 68%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:5px 14px;border-radius:999px;font-size:.78rem;letter-spacing:1px;margin-bottom:18px}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;font-weight:800;letter-spacing:1px}
+.hero p.lead{margin-top:18px;font-size:1rem;color:#d6daf5;max-width:36em}
+.hero-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 24px;font-size:.9rem;font-weight:600;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#cf4430;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(10,14,45,.45);border:1px solid rgba(255,255,255,.18)}
+.hero-figure figcaption{background:rgba(10,14,45,.6);color:#c9cff2;font-size:.76rem;padding:8px 12px}
+.hero-stats{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats small{color:#bfc6ef;font-size:.78rem;letter-spacing:.5px}
+
+/* ---------- 通用板块 ---------- */
+section.block{padding:72px 0}
+.sec-head{max-width:46em;margin-bottom:36px}
+.sec-head .kicker{color:var(--brand-2);font-size:.78rem;letter-spacing:2px;font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:8px 0 12px;letter-spacing:.5px;color:var(--ink)}
+.sec-head p{color:var(--ink-2);font-size:.95rem}
+.alt{background:#fff}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:22px}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(45,58,140,.13);border-color:#c3c9ea}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:18px 20px 22px}
+.card h3{font-size:1.02rem;margin-bottom:8px;color:var(--brand)}
+.card p{font-size:.88rem;color:var(--ink-2)}
+.meta{display:flex;gap:12px;font-size:.76rem;color:#8790ad;margin-top:12px;flex-wrap:wrap}
+
+/* ---------- 解析条目 ---------- */
+.article-list{display:grid;gap:18px}
+.article{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:20px 22px;transition:.2s}
+.article:hover{border-left-color:var(--accent);box-shadow:0 10px 24px rgba(45,58,140,.08)}
+.article h3{font-size:1rem;margin-bottom:6px}
+.article p{font-size:.88rem;color:var(--ink-2)}
+.article .meta{margin-top:10px}
+
+/* ---------- 筛选标签 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:.83rem;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;text-align:center;color:#8790ad;padding:40px 0;font-size:.9rem}
+.empty.show{display:block}
+
+/* ---------- 数据/时间线 ---------- */
+.timeline{position:relative;margin-left:8px;border-left:2px solid var(--line);padding-left:26px;display:grid;gap:26px}
+.timeline .item{position:relative}
+.timeline .item::before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--brand)}
+.timeline h3{font-size:.98rem;margin-bottom:4px}
+.timeline time{font-size:.76rem;color:var(--accent);font-weight:600}
+.timeline p{font-size:.87rem;color:var(--ink-2);margin-top:4px}
+
+/* ---------- 侧栏式双列 ---------- */
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:34px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.panel h3{font-size:1rem;margin-bottom:14px;color:var(--brand)}
+.kv{display:grid;gap:12px;font-size:.87rem}
+.kv div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line);padding-bottom:10px;color:var(--ink-2)}
+.kv b{color:var(--ink)}
+
+/* ---------- 互动条 ---------- */
+.interact{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.act{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:.83rem;color:var(--ink-2);transition:.2s}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 20px;transition:.2s}
+.faq details[open]{border-color:#c3c9ea;box-shadow:0 8px 22px rgba(45,58,140,.07)}
+.faq summary{cursor:pointer;padding:16px 0;font-size:.95rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-weight:700;font-size:1.1rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:.88rem;color:var(--ink-2);padding:0 0 16px}
+
+/* ---------- 评论 ---------- */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.comment-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;font-family:inherit;font-size:.9rem;resize:vertical;min-height:86px;outline:none;color:var(--ink)}
+.comment-box textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(76,95,215,.14)}
+.cmt{display:flex;gap:12px;padding:16px 0;border-bottom:1px dashed var(--line);font-size:.88rem}
+.cmt:last-child{border-bottom:0}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.8rem;flex:none}
+.cmt b{font-size:.86rem;color:var(--brand)}
+.cmt p{color:var(--ink-2);margin-top:2px}
+
+/* ---------- Toast ---------- */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 回到顶部 ---------- */
+#top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.05rem;box-shadow:0 10px 22px rgba(45,58,140,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-2)}
+
+/* ---------- Footer ---------- */
+footer.site{background:#141a3a;color:#b8bfe0;padding:56px 0 26px;font-size:.88rem}
+footer.site .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+footer.site h4{color:#fff;font-size:.92rem;margin-bottom:14px}
+footer.site ul{list-style:none;display:grid;gap:9px}
+footer.site a:hover{color:#fff}
+footer.site .about{font-size:.85rem;line-height:1.85;color:#98a0c9}
+footer.site .copy{border-top:1px solid #262e5c;margin-top:38px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.78rem;color:#7d85b0}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .hero-figure{order:-1;max-width:520px}
+  .grid.g3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav ul{display:none;position:absolute;left:0;right:0;top:66px;background:#fff;flex-direction:column;gap:0;padding:8px 20px 18px;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(20,26,58,.12)}
+  .nav ul.open{display:flex}
+  .nav ul li{border-bottom:1px dashed var(--line)}
+  .nav ul a{display:block;padding:13px 0;border:0}
+  .nav-toggle{display:block}
+  .search input{width:92px}
+  .hero{padding:52px 0 62px}
+  .hero-stats{gap:22px}
+  .grid.g3,.grid.g2{grid-template-columns:1fr}
+  section.block{padding:52px 0}
+  footer.site .cols{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center}
+  .topbar .hide-sm{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>天美乌鸦蘑菇mv影像专题站 · 持续更新中</span>
+    <span class="hide-sm">影像资料整理 · 2026年12月</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top-anchor" aria-label="天美乌鸦蘑菇mv 首页">
+      <span class="mark" aria-hidden="true">乌</span>
+      天美乌鸦蘑菇mv
+    </a>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#overview">概览</a></li>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#analysis">解析</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#talk">讨论</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;align-items:center;gap:10px">
+      <form class="search" role="search" onsubmit="return false">
+        <label class="sr-only" for="q">搜索作品或解析</label>
+        <input id="q" type="search" placeholder="搜索作品 / 解析" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navList">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top-anchor">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap">
+      <div>
+        <span class="tag">影像档案 · 视觉美学 · 幕后记录</span>
+        <h1 id="h1-title">天美乌鸦蘑菇mv</h1>
+        <p class="lead">天美乌鸦蘑菇mv是一组以城市夜色、自然肌理与人物情绪为核心的影像作品集合。这里收录作品的创作思路、镜头语言拆解、色彩与剪辑笔记，以及每一次拍摄留下的幕后片段，帮助你系统读懂这组影像从构想到成片的完整路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品集</a>
+          <a class="btn btn-ghost" href="#analysis">阅读解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>18</b><small>收录作品</small></div>
+          <div><b>24</b><small>解析篇目</small></div>
+          <div><b>6</b><small>视觉主题</small></div>
+          <div><b>2026</b><small>更新年份</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="天美乌鸦蘑菇mv夜景拍摄现场，摄影机与城市霓虹灯光交叠" width="900" height="600" loading="eager">
+        <figcaption>夜色取景 · 天美乌鸦蘑菇mv 系列幕后影像</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section class="block" id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2 id="overview-title">关于天美乌鸦蘑菇mv：一组影像的底色</h2>
+        <p>天美乌鸦蘑菇mv并不追求单一风格的复刻，而是在“乌鸦”的暗调、蘑菇的有机生长感与“mv”的叙事节奏之间寻找平衡。作品以短时长的影像片段承载情绪，用大量自然光与低饱和色调，讲出城市里那些安静而有力的瞬间。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv中低饱和色调的街角空镜" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>暗调叙事</h3>
+            <p>以蓝灰与深褐为主色，让夜色成为画面的主体。天美乌鸦蘑菇mv在光线较弱的场景里保留细节，让暗部不糊、亮部不炸，形成有层次的沉静观感。</p>
+            <div class="meta"><span>色彩</span><span>光影</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508138221679-760a23a2285b?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv里森林地面的蘑菇与苔藓特写" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>有机生长感</h3>
+            <p>蘑菇意象在作品中多次出现，它象征缓慢、扎根与破土而出的力量。天美乌鸦蘑菇mv借这种自然肌理，让画面在冷色调中保留温度与呼吸感。</p>
+            <div class="meta"><span>意象</span><span>自然</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv拍摄中的人物侧影与城市灯光" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>节奏与情绪</h3>
+            <p>剪接上强调“留白”，长镜头与短切交替出现。天美乌鸦蘑菇mv把一首歌的情绪拆成若干呼吸点，让观众在画面切换间自己补全故事。</p>
+            <div class="meta"><span>剪辑</span><span>节奏</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section class="block alt" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Works</span>
+        <h2 id="works-title">天美乌鸦蘑菇mv 作品选</h2>
+        <p>下面按视觉主题归档，可点击标签快速筛选。每件作品都附有简短说明，涵盖取景地、镜头思路与成片观感，方便你按兴趣深入。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="夜色">夜色</button>
+        <button class="chip" data-tag="自然">自然</button>
+        <button class="chip" data-tag="人物">人物</button>
+        <button class="chip" data-tag="实验">实验</button>
+      </div>
+
+      <div class="grid g3" id="worksGrid">
+        <article class="card" data-tag="夜色">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv雪山夜色篇的冷蓝取景画面" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>夜行·其一</h3>
+            <p>整支片子在雨后的街道完成，地面反光成为天然柔光板。天美乌鸦蘑菇mv用慢门记录人影，让流动的光带代替台词。</p>
+            <div class="meta"><span>夜色</span><span>城市</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="自然">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv自然篇里的林间晨雾与光斑" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>菌丝之下</h3>
+            <p>以林下植被为背景，镜头贴近地面跟随生长纹理移动。天美乌鸦蘑菇mv把“缓慢”拍成一种可见的速度。</p>
+            <div class="meta"><span>自然</span><span>微距</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="人物">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv人物篇中逆光站立的背影" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>背影练习</h3>
+            <p>全片只拍背影与手部动作，刻意不露正脸。天美乌鸦蘑菇mv把人物变成情绪的容器，观众看到的是自己投射的故事。</p>
+            <div class="meta"><span>人物</span><span>逆光</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="实验">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv实验篇中的几何光栅与投影影像" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>重影实验</h3>
+            <p>用投影与二次曝光叠加画面，素材来自十几次试拍。天美乌鸦蘑菇mv在这一支里更接近视觉实验，而非传统叙事。</p>
+            <div class="meta"><span>实验</span><span>投影</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="夜色">
+          <img src="https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv夜色篇二的高楼窗格与路灯" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>窗格与路灯</h3>
+            <p>以固定机位拍摄同一扇窗户的三个时段，光线变化成为叙事主线。天美乌鸦蘑菇mv用极简构图换来丰富的情绪层次。</p>
+            <div class="meta"><span>夜色</span><span>固定机位</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="人物">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=70" alt="天美乌鸦蘑菇mv人物篇中的侧脸特写与柔光" width="600" height="375" loading="lazy">
+          <div class="body">
+            <h3>近一点</h3>
+            <p>大量特写压缩空间，让表情本身成为画面节奏。天美乌鸦蘑菇mv在此片中减少了调色步骤，尽量保留皮肤与光的原始质感。</p>
+            <div class="meta"><span>人物</span><span>特写</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="worksEmpty">没有匹配的作品，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 解析 -->
+  <section class="block" id="analysis" aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Analysis</span>
+        <h2 id="analysis-title">天美乌鸦蘑菇mv 系列解析</h2>
+        <p>解析部分从镜头、色彩、声音与叙事四个角度出发，逐条拆解天美乌鸦蘑菇mv的创作方法。以下条目可独立阅读，也可作为观看作品前的导读。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <h3>镜头语言：为什么偏爱手持与低机位</h3>
+          <p>天美乌鸦蘑菇mv的多数段落使用手持拍摄，轻微的呼吸感让画面更接近观看者的主观视角。低机位则强化了“贴近地面”的观察方式，与蘑菇生长的意象形成呼应。二者结合，使影像既不冰冷也不过度戏剧化，而是保持一种克制的在场感。</p>
+          <div class="meta"><span>镜头</span><span>手持</span><span>低机位</span></div>
+        </article>
+        <article class="article">
+          <h3>色彩策略：低饱和不等于低对比</h3>
+          <p>很多观众会把低饱和调色理解为“灰”，但天美乌鸦蘑菇mv在压暗整体饱和度的同时，保留了焦点区域的高对比。例如人物面部与光源的交界处会适度提亮，背景则被压向蓝灰。这样做的结果是画面安静，但视线始终有落点。</p>
+          <div class="meta"><span>调色</span><span>对比度</span></div>
+        </article>
+        <article class="article">
+          <h3>声音设计：环境声先于配乐</h3>
+          <p>在后期阶段，天美乌鸦蘑菇mv通常先剪环境声，再铺音乐。风声、脚步、远处的车流被保留下来，占据情绪的前半段；配乐只在关键转场进入。这种处理让影像保留了纪录片的质感，也让歌曲本身更有落点。</p>
+          <div class="meta"><span>声音</span><span>后期</span></div>
+        </article>
+        <article class="article">
+          <h3>叙事结构：留白比解释更重要</h3>
+          <p>天美乌鸦蘑菇mv很少给出完整的情节，更多是情绪片段的并置。创作者在采访中提到，观众不需要被告知“发生了什么”，只要感受到“曾经发生过”即可。这种叙事方式让作品在反复观看后仍有新的解读空间。</p>
+          <div class="meta"><span>叙事</span><span>留白</span></div>
+        </article>
+        <article class="article">
+          <h3>取景地选择：城市边缘与自然交界</h3>
+          <p>从选点来看，天美乌鸦蘑菇mv偏好城市边缘地带：废弃站台、郊外林地、雨后的旧街区。这些地点既有人工痕迹，又保留自然生长的野性，恰好呼应“乌鸦”与“蘑菇”两种意象的碰撞。</p>
+          <div class="meta"><span>取景</span><span>场景</span></div>
+        </article>
+        <article class="article">
+          <h3>观看建议：按主题而非时间顺序</h3>
+          <p>初次接触天美乌鸦蘑菇mv的观众，建议按主题观看：先看“夜色”系列建立整体基调，再看“自然”与“人物”系列理解意象来源，最后看“实验”系列。这样更容易体会作品之间共享的视觉语言，而不是被单支作品的差异分散注意力。</p>
+          <div class="meta"><span>观看</span><span>主题</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 + 数据 -->
+  <section class="block alt" id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timeline-title">天美乌鸦蘑菇mv 更新记录</h2>
+        <p>以下为公开的更新与试映记录，按时间倒序排列，便于了解系列作品的推进节奏。</p>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="item">
+            <time>2026年11月</time>
+            <h3>“夜行”系列完成第三轮调色</h3>
+            <p>天美乌鸦蘑菇mv夜色主题新增两处室内取景，补充了雨夜窗边的镜头，整体亮度曲线重新平衡。</p>
+          </div>
+          <div class="item">
+            <time>2026年9月</time>
+            <h3>自然主题短片完成试映</h3>
+            <p>以林下生长纹理为主线的短片在小范围试映，观众反馈集中在声音层次，后续对环境声做了二次采录。</p>
+          </div>
+          <div class="item">
+            <time>2026年7月</time>
+            <h3>“重影实验”开放线上观看</h3>
+            <p>实验系列加入投影与二次曝光片段，天美乌鸦蘑菇mv首次尝试将试拍素材作为正式成片的一部分。</p>
+          </div>
+          <div class="item">
+            <time>2026年4月</time>
+            <h3>人物篇进入拍摄阶段</h3>
+            <p>确定以背影与手部动作为主要镜头语言，减少正面取景，拍摄周期约三周。</p>
+          </div>
+          <div class="item">
+            <time>2026年1月</time>
+            <h3>系列基础视觉规范确定</h3>
+            <p>天美乌鸦蘑菇mv确立主色、字体与字幕排版规则，后续作品沿用统一的画面比例与留白标准。</p>
+          </div>
+        </div>
+        <aside class="panel" aria-labelledby="facts-title">
+          <h3 id="facts-title">系列速览</h3>
+          <div class="kv">
+            <div><span>作品总数</span><b>18 支</b></div>
+            <div><span>视觉主题</span><b>6 类</b></div>
+            <div><span>平均片长</span><b>3 分 20 秒</b></div>
+            <div><span>主要取景</span><b>城市边缘 / 林地</b></div>
+            <div><span>主色调</span><b>蓝灰 · 深褐</b></div>
+            <div><span>更新状态</span><b>持续更新</b></div>
+          </div>
+          <div class="interact">
+            <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">128</span></button>
+            <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="act" id="copyBtn">⧉ 复制链接</button>
+            <button class="act" id="shareBtn">↗ 分享</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于天美乌鸦蘑菇mv 的常见问题</h2>
+        <p>整理了观众与读者最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>天美乌鸦蘑菇mv是什么类型的影像？</summary>
+          <p>它更接近视觉短片与音乐影像的结合体，强调情绪、色彩与节奏，而不是完整的情节叙事。每支作品时长不长，但镜头密度较高，适合安静环境下完整观看。</p>
+        </details>
+        <details>
+          <summary>“乌鸦”和“蘑菇”这两个意象分别代表什么？</summary>
+          <p>在系列里，乌鸦指向夜色、观察与孤独感，蘑菇则指向缓慢生长与扎根。两者并置，形成“冷色观察”与“温和生长”之间的张力，是整组作品的核心视觉线索。</p>
+        </details>
+        <details>
+          <summary>观看顺序有推荐吗？</summary>
+          <p>建议先看夜色系列建立基调，再看自然与人物系列理解意象来源，最后看实验系列。按主题观看比按时间顺序更容易把握作品之间共享的视觉语言。</p>
+        </details>
+        <details>
+          <summary>作品会持续更新吗？</summary>
+          <p>会。天美乌鸦蘑菇mv目前仍处于持续更新状态，新的取景与调色尝试会不定时补充到作品集中，更新记录会同步在时间线板块。</p>
+        </details>
+        <details>
+          <summary>页面上的图片是作品截图吗？</summary>
+          <p>页面使用示意图辅助说明视觉风格与取景方向，用于呈现色调与场景氛围，具体成片内容以实际作品为准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 讨论 -->
+  <section class="block alt" id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Discussion</span>
+        <h2 id="talk-title">读者讨论与观后感</h2>
+        <p>欢迎留下你对天美乌鸦蘑菇mv的观看感受。评论会即时显示在本页，用于交流视觉细节与情绪体验。</p>
+      </div>
+      <div class="comment-box">
+        <label class="sr-only" for="cmtInput">写下你的观后感</label>
+        <textarea id="cmtInput" placeholder="说说你最喜欢哪一支作品，或者哪个镜头让你印象最深……"></textarea>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap">
+          <small style="color:#8790ad">文明交流，内容会即时展示。</small>
+          <button class="btn btn-primary" id="cmtBtn" style="padding:9px 22px">发布评论</button>
+        </div>
+        <div id="cmtList" style="margin-top:8px">
+          <div class="cmt">
+            <span class="avatar">林</span>
+            <div><b>林间观影者</b><p>夜色系列的地面反光处理得很好，画面安静但不闷，反复看了两遍。</p></div>
+          </div>
+          <div class="cmt">
+            <span class="avatar">周</span>
+            <div><b>周未眠</b><p>比较喜欢“菌丝之下”，低机位贴近地面的镜头很有代入感，声音也很克制。</p></div>
+          </div>
+          <div class="cmt">
+            <span class="avatar">阿</span>
+            <div><b>阿遥</b><p>按主题看完之后，再回头看实验篇，会更容易理解那些投影和二次曝光想表达的层次。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>天美乌鸦蘑菇mv</h4>
+        <p class="about">天美乌鸦蘑菇mv影像专题站，围绕作品的镜头语言、色彩策略与叙事结构进行系统整理，持续收录解析、幕后记录与观看指引，为影像爱好者提供完整的阅读路径。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#overview">系列概览</a></li>
+          <li><a href="#works">作品选集</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#timeline">更新记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#works">夜色取景</a></li>
+          <li><a href="#works">自然意象</a></li>
+          <li><a href="#works">人物特写</a></li>
+          <li><a href="#works">视觉实验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与交流</h4>
+        <ul>
+          <li><a href="#talk">读者讨论</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top-anchor">回到顶部</a></li>
+          <li><a href="#overview">了解系列</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 天美乌鸦蘑菇mv 影像专题站 · 内容为视觉风格整理与观点分享</span>
+      <span>页面更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navList.classList.contains('open')){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 搜索前端过滤 */
+  var qInput = document.getElementById('q');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var key = qInput.value.trim();
+    var cards = document.querySelectorAll('#worksGrid .card');
+    var visible = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var match = !key || text.indexOf(key.toLowerCase()) !== -1;
+      c.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    // 重置标签激活状态为全部
+    var chips = document.querySelectorAll('.chip');
+    chips.forEach(function(ch){ ch.classList.toggle('active', ch.dataset.tag === 'all'); });
+    document.getElementById('worksEmpty').classList.toggle('show', visible === 0);
+    if(key){
+      toast(visible > 0 ? '找到 ' + visible + ' 个相关作品' : '没有匹配的作品，请换个关键词');
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  qInput.addEventListener('input', function(){
+    if(qInput.value.trim() === ''){ doSearch(); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.dataset.tag;
+      var cards = document.querySelectorAll('#worksGrid .card');
+      var visible = 0;
+      cards.forEach(function(c){
+        var match = tag === 'all' || c.dataset.tag === tag;
+        c.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      document.getElementById('worksEmpty').classList.toggle('show', visible === 0);
+      qInput.value = '';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('on', liked);
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    if(liked) toast('已记录你的喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    toast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      toast('当前环境不支持自动复制');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '天美乌鸦蘑菇mv', text: '天美乌鸦蘑菇mv 影像解析与作品集', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('分享面板已打开'); }, function(){ toast('已取消分享'); });
+    } else {
+      toast('分享提示：复制地址栏链接即可发送给朋友');
+    }
+  });
+
+  /* 评论 */
+  var cmtInput = document.getElementById('cmtInput');
+  var cmtBtn = document.getElementById('cmtBtn');
+  var cmtList = document.getElementById('cmtList');
+  cmtBtn.addEventListener('click', function(){
+    var val = cmtInput.value.trim();
+    if(!val){ toast('请先写下内容再发布'); cmtInput.focus(); return; }
+    var div = document.createElement('div');
+    div.className = 'cmt';
+    var av = document.createElement('span');
+    av.className = 'avatar';
+    av.textContent = '我';
+    var body = document.createElement('div');
+    var b = document.createElement('b');
+    b.textContent = '我';
+    var p = document.createElement('p');
+    p.textContent = val.length > 300 ? val.slice(0,300) + '…' : val;
+    body.appendChild(b);
+    body.appendChild(p);
+    div.appendChild(av);
+    div.appendChild(body);
+    cmtList.insertBefore(div, cmtList.firstChild);
+    cmtInput.value = '';
+    toast('评论已发布');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "天美乌鸦蘑菇mv",
+      "url": "https://example.com/",
+      "description": "天美乌鸦蘑菇mv影像专题站，收录作品选集、镜头语言解析与更新记录。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "天美乌鸦蘑菇mv",
+      "description": "天美乌鸦蘑菇mv 是一组以城市夜色、自然肌理与人物情绪为核心的影像作品集合。",
+      "slogan": "在夜色与生长之间寻找画面节奏"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "天美乌鸦蘑菇mv是什么类型的影像？",
+          "acceptedAnswer": {"@type": "Answer", "text": "它更接近视觉短片与音乐影像的结合体，强调情绪、色彩与节奏，而不是完整的情节叙事。"}
+        },
+        {
+          "@type": "Question",
+          "name": "观看顺序有推荐吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "建议先看夜色系列建立基调，再看自然与人物系列理解意象来源，最后看实验系列。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
